@@ -1,4 +1,14 @@
 <h1>< Bem vindo ao meu GitHub 👾​ /></h1>
+  <h4>Me chamo Soloncy Moura, sou desenvolvedor Full Stack em formação | Estudante de Análise e Desenvolvimento de Sistemas
+
+Tenho interesse em desenvolvimento de software, engenharia de dados e construção de soluções tecnológicas.
+
+Atualmente, estou aprofundando meus conhecimentos em Java, Python, JavaScript, TypeScript e desenvolvimento de aplicações web.
+
+Gosto de transformar problemas reais em soluções através da programação, explorando desde a construção de interfaces até APIs, integração com bancos de dados e arquitetura de aplicações.
+
+Atualmente focado em: Desenvolvimento Full Stack, Java, Spring Boot, React e SQL.</h4>
+<hr/>
 <div margin="500px" align="center">
   <a href=ttps://github-stats-extended.vercel.app/api?username=solonm12">
   <img height="200cm" src="https://github-stats-extended.vercel.app/api?username=solonm12&rank_icon=github&hide_title=false&custom_title=%20Soloncy's%20Stats&show_icons=true&include_all_commits=true&theme=github_dark"/>
@@ -16,8 +26,6 @@ Stacks
   <img  height="50cm" src="https://icon.icepanel.io/Technology/svg/Java.svg" alt="Java"/>
   
   <img  height="50cm" src="https://images.icon-icons.com/2108/PNG/512/javascript_icon_130900.png" alt="JavaScript"/>
-  
-<img  height="50cm" src="https://images.icon-icons.com/10519/PNG/512/533867_typescript_v091f55da8db1.png" alt="TypeScript"/>
 </div>
 <h3 align="center"> Front-End</h3>
 <div align="center">
@@ -42,6 +50,14 @@ Stacks
   <img  height="50cm" src="https://icon.icepanel.io/Technology/svg/PostgresSQL.svg" alt="PostgreeSql"/>
   
   <img  height="50cm" src="https://icon.icepanel.io/Technology/png-shadow-512/SQLite.png" alt="Sqlite"/>
+</div>
+<h3 align="center"> Learning⌛</h3>
+ <div align="center">
+<img  height="50cm" src="https://images.icon-icons.com/10519/PNG/512/533867_typescript_v091f55da8db1.png" alt="TypeScript"/>
+  
+  <img  height="50cm" src="https://icon.icepanel.io/Technology/svg/Docker.svg" alt="Docker"/>
+
+  <img  height="50cm" src="https://icon.icepanel.io/Technology/png-shadow-512/AWS.png" alt="AWS"/>
 </div>
 <hr/>
 <h2>Media</h2>
