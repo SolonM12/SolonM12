@@ -26,6 +26,8 @@ Stacks
   <img  height="50cm" src="https://icon.icepanel.io/Technology/svg/Java.svg" alt="Java"/>
   
   <img  height="50cm" src="https://images.icon-icons.com/2108/PNG/512/javascript_icon_130900.png" alt="JavaScript"/>
+  
+  <img  height="50cm" src="https://images.icon-icons.com/10519/PNG/512/533867_typescript_v091f55da8db1.png" alt="TypeScript"/>
 </div>
 <h3 align="center"> Front-End</h3>
 <div align="center">
@@ -53,8 +55,7 @@ Stacks
 </div>
 <h3 align="center"> Learning⌛</h3>
  <div align="center">
-<img  height="50cm" src="https://images.icon-icons.com/10519/PNG/512/533867_typescript_v091f55da8db1.png" alt="TypeScript"/>
-  
+  <img  height="50cm" src="https://cdn.jsdelivr.net/gh/homarr-labs/dashboard-icons/svg/ollama-dark.svg" alt="Ollama"/>
   <img  height="50cm" src="https://icon.icepanel.io/Technology/svg/Docker.svg" alt="Docker"/>
 
   <img  height="50cm" src="https://icon.icepanel.io/Technology/png-shadow-512/AWS.png" alt="AWS"/>
