@@ -7,7 +7,7 @@ Atualmente, estou aprofundando meus conhecimentos em Java, Python, JavaScript, T
 
 Gosto de transformar problemas reais em soluções através da programação, explorando desde a construção de interfaces até APIs, integração com bancos de dados e arquitetura de aplicações.
 
-Atualmente focado em: Desenvolvimento Full Stack, Java, Spring Boot, React e SQL.</h4>
+Atualmente focado em: Spec-Driven Architecture.</h4>
 <hr/>
 <div margin="500px" align="center">
   <a href=ttps://github-stats-extended.vercel.app/api?username=solonm12">
